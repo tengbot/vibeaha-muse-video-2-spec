@@ -1,0 +1,30 @@
+{
+  "tool": "Muse Video 2 AI Generator \u2014 5s-20s With Audio | VibeAha",
+  "url": "https://vibeaha.com/muse-video-2",
+  "free_preview": "1 daily free storyboard preview frame (0 credits, no login); paid video only",
+  "resolution": "1280x720 MP4 with native synced stereo audio",
+  "durations_sec": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "credits_per_duration": {
+    "5s": 16,
+    "10s": 32,
+    "15s": 48,
+    "20s": 64
+  },
+  "aspect_ratios": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:3",
+    "3:4",
+    "21:9",
+    "auto"
+  ],
+  "max_reference_images": 4,
+  "reference_retention_hours": 24,
+  "pricing": "$9.90 one-time Pack (180 credits, never expires) or $19.90/mo Pro (400 credits); 100% auto-refund on fail"
+}
